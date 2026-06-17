@@ -34,10 +34,10 @@ Deliberately small, founder-built, and founder-supported. No account managers, n
 Stefan Wölflinger is the founder, sole developer, and the person who answers every support email.
 
 ### Credentials and track record
-- 4+ years building production integrations against the apaleo OpenAPI
+- 5+ years building production integrations against the apaleo OpenAPI
 - 15+ years in software development (career start 2010)
 - **Geprüfter Datenschutzexperte** (certified GDPR / data-protection expert), UBIT-Akademie incite, May 2018 — the qualification underlying all GDPR-related products and audit services
-- Led a hotel company's full migration from a legacy PMS to apaleo in 2022
+- Led a hotel company's full migration from a legacy PMS to apaleo in February 2021
 - Three shipped, live apaleo products; GIMSI certified in the apaleo App Store (Aug 2024)
 - Estimated to be one of a very small number (~5–10) of genuine apaleo specialists globally
 
@@ -148,7 +148,7 @@ Manual hotel dunning typically means spreadsheets, copy-pasted email templates, 
 
 #### Momentum
 - Evolved from a manual dunning module inside GIMSI
-- Pilot #1 live (the same hotel company Stefan migrated to apaleo in 2022)
+- Pilot #1 live (the same hotel company Stefan migrated to apaleo in February 2021)
 - apaleo App Store listing target: Q3 2026; general availability: Q4 2026
 
 #### Pricing
@@ -252,7 +252,7 @@ Every price increase applies only to new customers. Existing customers keep the 
 Every HoTechOlution product is built directly on apaleo's OpenAPI and live webhooks. Cases close in seconds, not on tomorrow's batch run, and the UI embeds inside apaleo One. No CSV exports, no nightly syncs, no "integration partners" in the middle.
 
 ### 2. Who builds and supports the software?
-Stefan Wölflinger — founder, sole developer, and the person who answers your email. 4+ years on the apaleo OpenAPI, 15+ years in software development, certified Datenschutzexperte in Vienna.
+Stefan Wölflinger — founder, sole developer, and the person who answers your email. 5+ years on the apaleo OpenAPI, 15+ years in software development, certified Datenschutzexperte in Vienna.
 
 ### 3. Are your apps GDPR-compliant?
 Yes. Built in Europe, hosted in the EU, designed by a Geprüfter Datenschutzexperte. Each customer's data is isolated; payment links use Apaleo Pay; no US sub-processors in the request path. We can also run a full GDPR audit on your apaleo stack — see Consulting.

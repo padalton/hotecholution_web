@@ -23,9 +23,9 @@
 
 ## Founder
 - Stefan Wölflinger — founder, sole developer, sole support
-- 4+ years building on the apaleo OpenAPI; 15+ years in software development
+- 5+ years building on the apaleo OpenAPI; 15+ years in software development
 - Geprüfter Datenschutzexperte (certified GDPR expert), UBIT-Akademie 2018
-- Led a hotel company's migration to apaleo in 2022
+- Led a hotel company's migration to apaleo in February 2021
 - "When you write in, Stefan replies."
 
 ## Why apaleo only
