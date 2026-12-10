@@ -48,6 +48,7 @@ async function build() {
   await safeCopy("impressum-en.html", "impressum-en.html");
   await safeCopy("datenschutz.html", "datenschutz.html");
   await safeCopy("privacy-policy.html", "privacy-policy.html");
+  await safeCopy("google39b634fa87926316.html", "google39b634fa87926316.html");
 
   // Product landing pages — copied verbatim, no i18n substitution.
   // Source layout:    products/<slug>/index.html        →  dist/products/<slug>/index.html
