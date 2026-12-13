@@ -179,7 +179,7 @@ Repeat for `/de/`, `/products/<slug>/`, `/de/products/<slug>/`, `/impressum.html
 - **Phone:** +43 676 919 55 42 (assembled in JS at click time; visible only on legal pages by law)
 - **Booking link:** https://meetings-eu1.hubspot.com/stefan-woelflinger (plain link, never an iframe)
 - **WKO firm directory:** https://firmen.wko.at/stefan-w%c3%b6lflinger/nieder%c3%b6sterreich/33f82eec-a485-453c-9e00-c8f26fdcf61f
-- **WKO firmaid:** 1351eeb1-2c33-4a96-8265-73894fd4a72d
+- **WKO firmaid:** 33f82eec-a485-453c-9e00-c8f26fdcf61f
 - **Founding date:** 2023-05
 - **Legal form:** Einzelunternehmen (sole proprietorship), Kleinunternehmer §6(1)(27) UStG (no VAT charged)
 - **GIMSI metrics (use conservatively):** 27+ hotels, 7,000+ offers, 110,000+ reservations, certified in apaleo App Store Aug 2024
