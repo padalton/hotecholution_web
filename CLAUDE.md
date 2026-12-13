@@ -178,7 +178,7 @@ Repeat for `/de/`, `/products/<slug>/`, `/de/products/<slug>/`, `/impressum.html
 - **Email:** stefan@hotecholution.com
 - **Phone:** +43 676 919 55 42 (assembled in JS at click time; visible only on legal pages by law)
 - **Booking link:** https://meetings-eu1.hubspot.com/stefan-woelflinger (plain link, never an iframe)
-- **WKO firm directory:** https://firmen.wko.at/stefan-w%C3%B6lflinger/wien/?firmaid=1351eeb1-2c33-4a96-8265-73894fd4a72d
+- **WKO firm directory:** https://firmen.wko.at/stefan-w%c3%b6lflinger/nieder%c3%b6sterreich/33f82eec-a485-453c-9e00-c8f26fdcf61f
 - **WKO firmaid:** 1351eeb1-2c33-4a96-8265-73894fd4a72d
 - **Founding date:** 2023-05
 - **Legal form:** Einzelunternehmen (sole proprietorship), Kleinunternehmer §6(1)(27) UStG (no VAT charged)
