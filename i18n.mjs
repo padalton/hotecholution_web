@@ -258,7 +258,7 @@ export const I18N = {
     "foot.desc": "Fokussierte SaaS für apaleo-Hotels — entwickelt, ausgeliefert und betreut aus Wien.",
     "foot.h.products": "Produkte", "foot.h.company": "Unternehmen", "foot.h.contact": "Kontakt",
     "foot.contact": "Kontakt", "foot.addr": "Dr.-Franz-Josef-Schicht-Gasse 7/10, 2340 Mödling, Österreich",
-    "foot.legal": "© 2026 HoTechOlution — Stefan Wölflinger. Einzelunternehmen, WKO Wien. Nur B2B.",
+    "foot.legal": "© 2026 HoTechOlution — Stefan Wölflinger. Einzelunternehmen, WKO Niederösterreich. Nur B2B.",
     "foot.tag": "Hospitality · Technologie · S/Rev/Ev·olution",
     "foot.impressum": "Impressum", "foot.privacy": "Datenschutz",
 
