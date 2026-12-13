@@ -122,7 +122,7 @@ export const I18N = {
 
     "foot.desc": "Single-purpose SaaS for apaleo hotels — built, shipped and supported from Vienna.",
     "foot.h.products": "Products", "foot.h.company": "Company", "foot.h.contact": "Get in touch",
-    "foot.contact": "Contact", "foot.addr": "Marktgemeindegasse 63/D8, 1230 Vienna, Austria",
+    "foot.contact": "Contact", "foot.addr": "Dr.-Franz-Josef-Schicht-Gasse 7/10, 2340 Mödling, Austria",
     "foot.legal": "© 2026 HoTechOlution — Stefan Wölflinger. Sole proprietorship, WKO Vienna. B2B only.",
     "foot.tag": "Hospitality · Technology · S/Rev/Ev·olution",
     "foot.impressum": "Imprint", "foot.privacy": "Privacy",
@@ -257,7 +257,7 @@ export const I18N = {
 
     "foot.desc": "Fokussierte SaaS für apaleo-Hotels — entwickelt, ausgeliefert und betreut aus Wien.",
     "foot.h.products": "Produkte", "foot.h.company": "Unternehmen", "foot.h.contact": "Kontakt",
-    "foot.contact": "Kontakt", "foot.addr": "Marktgemeindegasse 63/D8, 1230 Wien, Österreich",
+    "foot.contact": "Kontakt", "foot.addr": "Dr.-Franz-Josef-Schicht-Gasse 7/10, 2340 Mödling, Österreich",
     "foot.legal": "© 2026 HoTechOlution — Stefan Wölflinger. Einzelunternehmen, WKO Wien. Nur B2B.",
     "foot.tag": "Hospitality · Technologie · S/Rev/Ev·olution",
     "foot.impressum": "Impressum", "foot.privacy": "Datenschutz",

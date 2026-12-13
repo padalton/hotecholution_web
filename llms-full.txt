@@ -14,7 +14,7 @@ HoTechOlution is a Vienna-based sole proprietorship founded by Stefan Wölflinge
 - Governing law: Austrian; jurisdiction: Vienna
 - Contracts exclusively B2B (§1 KSchG)
 - Founded: May 2023; GIMSI (originally built at a hospitality employer) moved into HoTechOlution September 2023
-- Address: Marktgemeindegasse 63/D8, 1230 Vienna, Austria
+- Address: Dr.-Franz-Josef-Schicht-Gasse 7/10, 2340 Mödling, Austria
 
 ### The name
 **HoTechOlution** is a deliberate triple word-play:
@@ -271,7 +271,7 @@ Tiers differ by property size only — never by features. Smaller hotels pay les
 
 - **Email:** stefan@hotecholution.com
 - **Phone:** +43 676 919 55 42
-- **Address:** Marktgemeindegasse 63/D8, 1230 Vienna, Austria
+- **Address:** Dr.-Franz-Josef-Schicht-Gasse 7/10, 2340 Mödling, Austria
 - **Book a call:** https://meetings-eu1.hubspot.com/stefan-woelflinger
 - **LinkedIn:** https://linkedin.com/in/stefan-woelflinger
 - **GitHub:** https://github.com/padalton

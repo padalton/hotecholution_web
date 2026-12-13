@@ -174,7 +174,7 @@ Repeat for `/de/`, `/products/<slug>/`, `/de/products/<slug>/`, `/impressum.html
 
 ## Authoritative facts (do not contradict)
 
-- **Address:** Marktgemeindegasse 63/D8, 1230 Vienna, Austria
+- **Address:** Dr.-Franz-Josef-Schicht-Gasse 7/10, 2340 Mödling, Austria
 - **Email:** stefan@hotecholution.com
 - **Phone:** +43 676 919 55 42 (assembled in JS at click time; visible only on legal pages by law)
 - **Booking link:** https://meetings-eu1.hubspot.com/stefan-woelflinger (plain link, never an iframe)
